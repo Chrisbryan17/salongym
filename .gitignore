@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.sqlite-*
+agent-run/
+trusted-run/
+submission.json

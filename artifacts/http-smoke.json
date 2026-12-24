@@ -1,0 +1,19 @@
+{
+  "passed": 13,
+  "total": 13,
+  "checks": {
+    "agent_task_public_only": true,
+    "schema_has_no_answers": true,
+    "grade_hidden": true,
+    "reset_hidden": true,
+    "report_hidden": true,
+    "no_op_rejected": true,
+    "bad_operation_atomic": true,
+    "tool_step_1": true,
+    "tool_step_2": true,
+    "tool_step_3": true,
+    "reference_agent_run": true,
+    "idempotent_http": true,
+    "valid_but_extra_rejected": true
+  }
+}

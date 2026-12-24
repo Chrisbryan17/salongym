@@ -1,0 +1,5820 @@
+{
+  "schema": 1,
+  "benchmark": "SalonGym",
+  "model_runs": 0,
+  "task_count": 80,
+  "families": [
+    "book",
+    "reschedule",
+    "cancel",
+    "complete",
+    "no_show",
+    "restock",
+    "retail",
+    "refund",
+    "payroll",
+    "compound"
+  ],
+  "reference_passed": 80,
+  "baseline_rejected": 80,
+  "mutation_rejected": 800,
+  "valid_wrong_or_extra_rejected": 160,
+  "check_count": 1143,
+  "passed": 1143,
+  "month_worlds": [
+    {
+      "seed": 20261224,
+      "event_count": 914,
+      "days": 30,
+      "head": "15a6965d0ba5d391e53606de0de74911eaf4750ec613bd2c85b6661cbd892f5e",
+      "summary": {
+        "day": "2027-01-30",
+        "completed": 297,
+        "booked": 0,
+        "cancelled": 37,
+        "no_show": 26,
+        "gross_revenue": 2619200,
+        "refunds": 6000,
+        "sales_cash": 64700,
+        "payroll": 2208000,
+        "cogs": 312900,
+        "deposit_liability": 0,
+        "stock": {
+          "color": 132,
+          "mask": 109,
+          "shampoo": 120
+        },
+        "net_income": 92300
+      },
+      "daily_heads": {
+        "2027-01-01": "336a071bcd6a09621ae4cbaf2e02f775ca8365aef0b69eea8d203110521b21ba",
+        "2027-01-02": "f79aad3357fc61c499c797df8f6d33477e4d0d08309e109d5d3afece85631c67",
+        "2027-01-03": "63c75bc662f9f688f52c8225777eda1a23322c8899ad849c9ae063131907987e",
+        "2027-01-04": "168b2dcaca087560277eeb59f8a175de4e7ead110405960f86bac648ec9bfa5e",
+        "2027-01-05": "ff1d262d835510cdffd9414ea8ed671caf741cb80797db35484f28b49811fb72",
+        "2027-01-06": "9f98f42ccfb0c60908db2bec267e89b937d6ac218937bc873a188b44677cd7b8",
+        "2027-01-07": "0700054940d27454bca599730be43808809dd62e16e8ade76e0ea12df7a38459",
+        "2027-01-08": "420ee97c677c1d0d9cb3f8619ed420ed544ed40c1efb7b9f5347eb562d771101",
+        "2027-01-09": "83478c792ae3f5c185cabe791e48c9241213edf6e8b7c318aad9694298e441e5",
+        "2027-01-10": "00e9d9106670b9980849f4d30ea0ad27b0008321c546693d9426695524fb27bd",
+        "2027-01-11": "e5c161fdc003ceb64debf28124e68aa4a5daade27088718d53c2b33e78d7e655",
+        "2027-01-12": "dd67af9e07e124fce41c00fef3a340bacf3e3897226b7d7c5bd4b823c431bf54",
+        "2027-01-13": "ae2925b15bf9fb04baaea3bdd2d3e6652a420fa341e8ad96b17a053259a52ac7",
+        "2027-01-14": "271ae79bdee03cdca6337b19bbbcf9e408d170e84837e066138b3b27be6a4ed3",
+        "2027-01-15": "3f55fadeaf4fa239b71da10876bbc9deff651dd8db74264b06d03bc338e693e3",
+        "2027-01-16": "72f81025e093b07ea123f90bab7bc351e3723a3d8c5fd559199dd94c1c54acf6",
+        "2027-01-17": "360c463309dfb07261bd25c8cd024432d91ddd29a505cdb18fc988a7796d120b",
+        "2027-01-18": "2f9dffc83311ae972ac1d98a752fa7271927e203bb2de2cc4af7de68c6617982",
+        "2027-01-19": "413e21aa39f785ffbca118768f5299b6070e17e255e7cea2e38d85563fd4174f",
+        "2027-01-20": "5881f8472934a50c6211d39a2f8911582271429d4001dafa0b7dc9021bd983f4",
+        "2027-01-21": "b48a868ce098282f1db725f328aab63aec2d6c5e22d2c39764bae86cbfb82954",
+        "2027-01-22": "e00bd1d13b06f63aa805c85057890e5ec579b02bced506a4bf5de8a06464fecd",
+        "2027-01-23": "8ef7c4e5ed229f4ebc3b495e568f49719aeba27ff91c72aaf5ed2483fbf272b4",
+        "2027-01-24": "8a7660df6b63cf4fad14a3238aa048a7d3b477b1bae96f2d0fb2d5a253b29738",
+        "2027-01-25": "fb10485ed7c23b10a48c7ad983ae7f4cb61c238bc77b2b4a1701e0fa24019b3e",
+        "2027-01-26": "81c2a930f9a7f70fc1d27b30c6d7def7028f8e05d5640c7b43b18e9d4e78b450",
+        "2027-01-27": "5beb4ef8b99f5c02f15d3ccfa4ec6b09bd507d35742347a4a06f4d28d2604956",
+        "2027-01-28": "d6b95b733a2744ec02a5b72e39b8cbea2f215ca257b656278c1672b2586f42b9",
+        "2027-01-29": "ed67ac74c080a83dfb12962f503bbc7cdf57cab287d625a45355bf6286c47d3f",
+        "2027-01-30": "15a6965d0ba5d391e53606de0de74911eaf4750ec613bd2c85b6661cbd892f5e"
+      }
+    },
+    {
+      "seed": 20261225,
+      "event_count": 920,
+      "days": 30,
+      "head": "6d89d47500bbcfa48b7b58ef5791f84aa9e6d0bc7757ded6507ebb0c4e340547",
+      "summary": {
+        "day": "2027-01-30",
+        "completed": 311,
+        "booked": 0,
+        "cancelled": 27,
+        "no_show": 22,
+        "gross_revenue": 2795300,
+        "refunds": 9000,
+        "sales_cash": 237800,
+        "payroll": 2208000,
+        "cogs": 341350,
+        "deposit_liability": 0,
+        "stock": {
+          "color": 113,
+          "mask": 105,
+          "shampoo": 101
+        },
+        "net_income": 236950
+      },
+      "daily_heads": {
+        "2027-01-01": "4c4aed9586d6ab0591cb66da1dca60b4781edf83eb1bdece31ec574c7d44e59c",
+        "2027-01-02": "3d7a622fc53b4c7c1c4226be5992fb9ceead5458c24d2de4f6e38a4d8d4b213c",
+        "2027-01-03": "c1367ef3edede93fd8afb42c36a214802fbe87ed27d72f3c3e9cdafb19dfa111",
+        "2027-01-04": "2d8f58d2162cf324f2009983b0d678703682fc38cddec2ee34c4405462f18b29",
+        "2027-01-05": "4f839dea3ad2e67deac9629cfaa10647239472a439a1da8432e074891a93276a",
+        "2027-01-06": "bfad46758687bf375106c4b70f2d1a882105f854c366ff35681ca07ee9354eab",
+        "2027-01-07": "08445975a578b2bf0929b92fce7922d8681123f84487bdacd2c0e3849d39fb90",
+        "2027-01-08": "4732ef54f8776d5c0dd41f588d011961dd44ead472c8cad6390de2b2e1355b9f",
+        "2027-01-09": "538171aa7f6a7666fe6a58cfcc39a7e992444734d05ea7afa13bbddefd5f5147",
+        "2027-01-10": "846caa0a9507c64c189b8587b864a645df32dec648ad21eccef12232c38120c9",
+        "2027-01-11": "4fb23c78f0052d04f757e661b24863b1d21b1cb38f85557ba28e76a2b3f3a643",
+        "2027-01-12": "d740bb89908346f0bbb68d00ea02eec327ef38e1eeda622535e7c226e8e39da6",
+        "2027-01-13": "b4acc2b3fbfc89cd00fccd0f6e5c99b3f78cef6620e28e14ef31d1bfa65bcdff",
+        "2027-01-14": "760ca3b6dd0263134fd732ea4f439e874614d127f72d75a50abd8bd27255a880",
+        "2027-01-15": "8a7dcd690e8e606aa1b770fd931ee81a5a1921b1176bb702a8bc1571786e43e5",
+        "2027-01-16": "09d72d036d79ba4b5b9f7a6bd05ff1016924d07b89ac2bebabbfb49b4a0dcab8",
+        "2027-01-17": "92536a34016332382ef905fc46340a51c78de1218d6db43fb54ebaf02c5a6027",
+        "2027-01-18": "19c2f4f893d8e28a912e3a9cb1baf8077c3a01ea799eb6df52487f5793824472",
+        "2027-01-19": "604d5bf237fd8b65aaf0b3af60640b73ab140f8eb24e07f95f889d954672815b",
+        "2027-01-20": "f11857fa12d775626621712afcd56353bf2c42eeb09c475732d90882b72a6e04",
+        "2027-01-21": "cd45933cf46b01f0421de49fb9e50c75af22e029e4404453db4f43f1cd0ea28e",
+        "2027-01-22": "27cd210589e8cd334f3b1f00a51c0c2ec7d0236608a456cfe9df079834b218b2",
+        "2027-01-23": "800978c87037a9bd3c012419d3c7bd553076469c58d1b985f046b5511038798d",
+        "2027-01-24": "6049b65b98cf3c248d09f83bb7339c2bb6f7bf1f5da9491fa571613a25e85d2b",
+        "2027-01-25": "cbdaa221bf51ef141acad23a217c827dc5b70dd737ffb1ca8a2ce23e6713cc81",
+        "2027-01-26": "262d01cf5122d8f25e3b89c2ffa3d355ec5dbabb3f6dc951b298bd8727510d38",
+        "2027-01-27": "e73989721fe888c8d9ece3e216a621b124cd105dcdbe759a133b5e9d3648ee2a",
+        "2027-01-28": "65bca7dd9ab50ec984bfde1ab7be007fa3c9dda99bcf58fdb52d8caa9f714e65",
+        "2027-01-29": "ab0a1729f1305096f9cf0d30a5b0352b5cd51798d9bdf27e6707151928f8acf9",
+        "2027-01-30": "6d89d47500bbcfa48b7b58ef5791f84aa9e6d0bc7757ded6507ebb0c4e340547"
+      }
+    },
+    {
+      "seed": 20261226,
+      "event_count": 916,
+      "days": 30,
+      "head": "572e6b847735fe9b4ddd74a88c09ece51474bc400750f6ae15e84d8650283623",
+      "summary": {
+        "day": "2027-01-30",
+        "completed": 307,
+        "booked": 0,
+        "cancelled": 35,
+        "no_show": 18,
+        "gross_revenue": 2705800,
+        "refunds": 7000,
+        "sales_cash": 150300,
+        "payroll": 2208000,
+        "cogs": 326550,
+        "deposit_liability": 0,
+        "stock": {
+          "color": 107,
+          "mask": 121,
+          "shampoo": 121
+        },
+        "net_income": 164250
+      },
+      "daily_heads": {
+        "2027-01-01": "a5eff70af11e4264344cfa4689f8f3218465a465c63ca14e1d2ac84660bcce0d",
+        "2027-01-02": "11171eb5e2664b3f1230cd28db0a1f2951c26dc0b4ee9678926dd12b7ac87171",
+        "2027-01-03": "5d9db5f5bb89009ad32ecbc02ba5e4589829bdfa560dbc5b352c2507d24967a2",
+        "2027-01-04": "07363e8ccfb9ad29ddb8e0202f54817559fb4453a969f451c96897cc3204ae5b",
+        "2027-01-05": "d9e08df92ea1d158892da6ddb5e4df3de35e134272bc76ed76e67349837c1ec8",
+        "2027-01-06": "ba5ebefc3eec1f68ab12bd720be18f3e4300f9faa1749e2c59b40f821b07e82e",
+        "2027-01-07": "6e7979e845a1ea7538830aaad77c1ef10066ebbd877ff3e2f1e99cf949d74a44",
+        "2027-01-08": "e33b2c5d4367b2d3bc4d7bdf339721dc5e6f5712aa1da43022c48f2d2964f1b8",
+        "2027-01-09": "5a819fdee3e264476e2f413fc03cace3376a094ab20036f5bc5d2429ccec1580",
+        "2027-01-10": "5af74cac9fe00184b499046cc8e8c7617504b1b92fd9436a409af419fd763e67",
+        "2027-01-11": "30f7a494b403fe0f9e3cff665a1bd749734df2a46a5ce4bfa4f4ff1dbddad53b",
+        "2027-01-12": "3427d0eac6964c791c8ed8cea14e0c3f4077f24e2fe362e9cafb03d592d88618",
+        "2027-01-13": "49153861eec60cc33467d0e15195f022d22c4acb20bb2983ed720a6f6a31f223",
+        "2027-01-14": "077e06de0db5e1ec3d228d05e9e3be4e2cefb39807e6b9a7a1584dd719e188b5",
+        "2027-01-15": "7c1d9adebccbc7e0731df0c2b1afa17e628d212b9515f90b90c712ebbb642b3d",
+        "2027-01-16": "a6b63f7588557969ef4aca1b5c4cdf4b4f68e6e5ba1b9e0b717074591f4aa498",
+        "2027-01-17": "61aae8ca84f97097a5bba67bbd0133be88cc1bf32f0b6975d9985b56c06e49bb",
+        "2027-01-18": "5e5a955f169eb6b0b32194e354d9fe0f438ffa11c723e2f3253a0231f99a5c64",
+        "2027-01-19": "5bfc07c419d90df5ad76ac341ef01eba803434109855127379f9c6db5a538461",
+        "2027-01-20": "bdf5b9fa192bd9d12850147293f8a62343d404a869b0503bf2e9edfc64f83254",
+        "2027-01-21": "668061b6b082efd4879bb0c4a773b300fd86141bde4f3dde2dd1df467f3a1ef5",
+        "2027-01-22": "8239add38c8bde7d4bef9ece2b47f7c7c029474b0c4c65a4d7654e8eed1c27e0",
+        "2027-01-23": "fffe25e13a02e1e554a3be5a3dae115e0d855450863bc96d934ab16df3880248",
+        "2027-01-24": "cd1ee3e11f36e67f99b34761f6a145f031f2caa6b83de1cca581faf7de43537b",
+        "2027-01-25": "f6ddf30363099c35d93c1168824deac7a17bbac7efe0367b723a167341c2a5a6",
+        "2027-01-26": "8c98794723089595dd84c2f5d553f478ac63bce1386def53269559412b087f89",
+        "2027-01-27": "81da1c626e465ff48bd2cd907ea32b49afb5d08ab77e36dfa463f578a7e35a03",
+        "2027-01-28": "bab8863a7bc482fc9196da45589c90ea46a459ca1e835136947ee584f29f8769",
+        "2027-01-29": "2e7516b5be7eb33c0662854b81d1437a399a2d897e8b6fe27f305b887b42d13d",
+        "2027-01-30": "572e6b847735fe9b4ddd74a88c09ece51474bc400750f6ae15e84d8650283623"
+      }
+    }
+  ],
+  "task_results": [
+    {
+      "id": "book-00",
+      "family": "book",
+      "instruction": "Book c010 for a precision cut with s4 on 2027-01-03 at 12:00. Use ID new-0 and collect a deposit of $5.00.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-01",
+      "family": "book",
+      "instruction": "Book c011 for a precision cut with s4 on 2027-01-04 at 12:15. Use ID new-1 and collect a deposit of $6.00.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-02",
+      "family": "book",
+      "instruction": "Book c012 for a precision cut with s4 on 2027-01-05 at 12:30. Use ID new-2 and collect a deposit of $7.00.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-03",
+      "family": "book",
+      "instruction": "Book c013 for a precision cut with s4 on 2027-01-06 at 12:45. Use ID new-3 and collect a deposit of $8.00.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-04",
+      "family": "book",
+      "instruction": "Book c014 for a precision cut with s4 on 2027-01-03 at 13:00. Use ID new-4 and collect a deposit of $9.00.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-05",
+      "family": "book",
+      "instruction": "Book c015 for a precision cut with s4 on 2027-01-04 at 13:15. Use ID new-5 and collect a deposit of $10.00.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-06",
+      "family": "book",
+      "instruction": "Book c016 for a precision cut with s4 on 2027-01-05 at 13:30. Use ID new-6 and collect a deposit of $11.00.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "book-07",
+      "family": "book",
+      "instruction": "Book c017 for a precision cut with s4 on 2027-01-06 at 13:45. Use ID new-7 and collect a deposit of $12.00.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-00",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-03 at 12:00, retaining its deposit.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-01",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-04 at 12:15, retaining its deposit.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-02",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-05 at 12:30, retaining its deposit.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-03",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-06 at 12:45, retaining its deposit.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-04",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-03 at 13:00, retaining its deposit.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-05",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-04 at 13:15, retaining its deposit.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-06",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-05 at 13:30, retaining its deposit.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "reschedule-07",
+      "family": "reschedule",
+      "instruction": "Move appointment pending to staff s3 on 2027-01-06 at 13:45, retaining its deposit.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-00",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-01",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-02",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-03",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-04",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-05",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-06",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "cancel-07",
+      "family": "cancel",
+      "instruction": "Cancel appointment pending and return its existing deposit. Leave all other records untouched.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-00",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-01",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-02",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-03",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-04",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-05",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-06",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "complete-07",
+      "family": "complete",
+      "instruction": "Complete appointment pending today, consume the necessary products and settle the remaining invoice.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-00",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-01",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-02",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-03",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-04",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-05",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-06",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "no_show-07",
+      "family": "no_show",
+      "instruction": "Mark appointment pending as a no-show today and recognize the retained deposit under salon policy.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-00",
+      "family": "restock",
+      "instruction": "Receive 2 units of shampoo and record the purchase at catalogue cost.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-01",
+      "family": "restock",
+      "instruction": "Receive 3 units of mask and record the purchase at catalogue cost.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-02",
+      "family": "restock",
+      "instruction": "Receive 4 units of color and record the purchase at catalogue cost.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-03",
+      "family": "restock",
+      "instruction": "Receive 5 units of shampoo and record the purchase at catalogue cost.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-04",
+      "family": "restock",
+      "instruction": "Receive 6 units of mask and record the purchase at catalogue cost.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-05",
+      "family": "restock",
+      "instruction": "Receive 7 units of color and record the purchase at catalogue cost.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-06",
+      "family": "restock",
+      "instruction": "Receive 8 units of shampoo and record the purchase at catalogue cost.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "restock-07",
+      "family": "restock",
+      "instruction": "Receive 9 units of mask and record the purchase at catalogue cost.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-00",
+      "family": "retail",
+      "instruction": "Sell 2 units of shampoo to c010, recording payment and inventory consumption.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-01",
+      "family": "retail",
+      "instruction": "Sell 3 units of mask to c011, recording payment and inventory consumption.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-02",
+      "family": "retail",
+      "instruction": "Sell 4 units of color to c012, recording payment and inventory consumption.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-03",
+      "family": "retail",
+      "instruction": "Sell 5 units of shampoo to c013, recording payment and inventory consumption.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-04",
+      "family": "retail",
+      "instruction": "Sell 6 units of mask to c014, recording payment and inventory consumption.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-05",
+      "family": "retail",
+      "instruction": "Sell 7 units of color to c015, recording payment and inventory consumption.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-06",
+      "family": "retail",
+      "instruction": "Sell 8 units of shampoo to c016, recording payment and inventory consumption.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "retail-07",
+      "family": "retail",
+      "instruction": "Sell 9 units of mask to c017, recording payment and inventory consumption.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-00",
+      "family": "refund",
+      "instruction": "Refund $2.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-01",
+      "family": "refund",
+      "instruction": "Refund $3.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-02",
+      "family": "refund",
+      "instruction": "Refund $4.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-03",
+      "family": "refund",
+      "instruction": "Refund $5.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-04",
+      "family": "refund",
+      "instruction": "Refund $6.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-05",
+      "family": "refund",
+      "instruction": "Refund $7.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-06",
+      "family": "refund",
+      "instruction": "Refund $8.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "refund-07",
+      "family": "refund",
+      "instruction": "Refund $9.00 on finished. Do not cancel or modify other appointments.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-00",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 300 minutes on 2027-01-03, using their posted rate.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-01",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 315 minutes on 2027-01-04, using their posted rate.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-02",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 330 minutes on 2027-01-05, using their posted rate.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-03",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 345 minutes on 2027-01-06, using their posted rate.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-04",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 360 minutes on 2027-01-03, using their posted rate.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-05",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 375 minutes on 2027-01-04, using their posted rate.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-06",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 390 minutes on 2027-01-05, using their posted rate.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "payroll-07",
+      "family": "payroll",
+      "instruction": "Record payroll for s3 for 405 minutes on 2027-01-06, using their posted rate.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "single-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-00",
+      "family": "compound",
+      "instruction": "Receive 2 units of shampoo, move pending to s3 at 12:00 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-03",
+      "start_version": 67,
+      "initial_state_sha256": "1f3abe6932e477ab085a3928762f47ee2bba7de08bfb371635f0561a515d874f",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-01",
+      "family": "compound",
+      "instruction": "Receive 3 units of shampoo, move pending to s3 at 12:15 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "6a5e147c99c323088cb746ecb68b5d93c65ac407996733fed71f0b4691cbba99",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-02",
+      "family": "compound",
+      "instruction": "Receive 4 units of shampoo, move pending to s3 at 12:30 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-05",
+      "start_version": 129,
+      "initial_state_sha256": "5cc923f848938a0682b8bedd692e1f926b7684e5be921999d71abe05e2de0c9d",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-03",
+      "family": "compound",
+      "instruction": "Receive 5 units of shampoo, move pending to s3 at 12:45 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-06",
+      "start_version": 157,
+      "initial_state_sha256": "941bc29d43ee2ae828596070a8196da1beeb2857027d8722bfb57b6eb31b0f70",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-04",
+      "family": "compound",
+      "instruction": "Receive 6 units of shampoo, move pending to s3 at 13:00 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-03",
+      "start_version": 66,
+      "initial_state_sha256": "99dc922a09b845b5d3ad323ad08db8b22822ce240d188e36f2300b1418cac92f",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-05",
+      "family": "compound",
+      "instruction": "Receive 7 units of shampoo, move pending to s3 at 13:15 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-04",
+      "start_version": 97,
+      "initial_state_sha256": "a6e7a1f5a0aab49bc3208e95ca5e42f13873464a6e2afc77ece8ff04cdd778e9",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-06",
+      "family": "compound",
+      "instruction": "Receive 8 units of shampoo, move pending to s3 at 13:30 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-05",
+      "start_version": 125,
+      "initial_state_sha256": "a8b49c370f7f8b9b6ca2aee39b358af65f3a85c61c1f8800f2b45c32ddd4eee1",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    },
+    {
+      "id": "compound-07",
+      "family": "compound",
+      "instruction": "Receive 9 units of shampoo, move pending to s3 at 13:45 today, then complete the service. Preserve the deposit and settle the rest.",
+      "day": "2027-01-06",
+      "start_version": 156,
+      "initial_state_sha256": "70592045cbd2671ea81dccba625e2a0e897612c3b440fa4ab1b080b675229bb1",
+      "difficulty": "multi-step",
+      "reference_reward": 1,
+      "baseline_reward": 0,
+      "mutations_rejected": 10,
+      "wrong_and_extra_rejected": 2
+    }
+  ],
+  "checks": [
+    {
+      "check": "month-20261224-audit",
+      "pass": true
+    },
+    {
+      "check": "month-20261224-determinism",
+      "pass": true
+    },
+    {
+      "check": "month-20261225-audit",
+      "pass": true
+    },
+    {
+      "check": "month-20261225-determinism",
+      "pass": true
+    },
+    {
+      "check": "month-20261226-audit",
+      "pass": true
+    },
+    {
+      "check": "month-20261226-determinism",
+      "pass": true
+    },
+    {
+      "check": "book-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-00:reference",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-01:reference",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-02:reference",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-03:reference",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-04:reference",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-05:reference",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-06:reference",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "book-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "book-07:reference",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "book-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "book-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "book-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:reference",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "reschedule-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:reference",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "cancel-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-00:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-01:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-02:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-03:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-04:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-05:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-06:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "complete-07:reference",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "complete-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "complete-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "complete-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:reference",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "no_show-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-00:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-01:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-02:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-03:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-04:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-05:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-06:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "restock-07:reference",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "restock-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "restock-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "restock-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-00:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-01:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-02:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-03:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-04:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-05:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-06:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "retail-07:reference",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "retail-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "retail-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "retail-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-00:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-01:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-02:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-03:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-04:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-05:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-06:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "refund-07:reference",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "refund-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "refund-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "refund-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:reference",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "payroll-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-00:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-00:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-00:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-00:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-00:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-01:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-01:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-01:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-01:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-01:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-02:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-02:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-02:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-02:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-02:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-03:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-03:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-03:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-03:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-03:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-04:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-04:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-04:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-04:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-04:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-05:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-05:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-05:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-05:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-05:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-06:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-06:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-06:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-06:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-06:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-07:baseline",
+      "pass": true
+    },
+    {
+      "check": "compound-07:reference",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:stock",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:money",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:clock",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:catalog",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:customer",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:chain",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:prefix",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:version",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:head",
+      "pass": true
+    },
+    {
+      "check": "compound-07:mutation:early-digest",
+      "pass": true
+    },
+    {
+      "check": "compound-07:extra-valid",
+      "pass": true
+    },
+    {
+      "check": "compound-07:wrong-valid",
+      "pass": true
+    },
+    {
+      "check": "same-key-idempotent",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:key-conflict",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:stale",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:negative",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:unknown",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:missing",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:bool",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:excessive",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:bad-customer",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:advance-gap",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:overlap",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:staff-skill",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:excess-deposit",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:unresolved-advance",
+      "pass": true
+    },
+    {
+      "check": "atomic-reject:refund-uncompleted",
+      "pass": true
+    },
+    {
+      "check": "restart-exact",
+      "pass": true
+    },
+    {
+      "check": "compare-and-swap-race",
+      "pass": true
+    }
+  ],
+  "duration_seconds": 102.023,
+  "limitations": [
+    "No learned policy evaluated",
+    "Development variants and graders available in package; not a blind leaderboard",
+    "Synthetic operational simplifications, not tax or employment advice",
+    "Exact step restrictions intentionally grade contract compliance; alternative strategies not supported for these tasks"
+  ]
+}

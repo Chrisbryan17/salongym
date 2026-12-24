@@ -1,0 +1,26 @@
+{
+  "passed": 9,
+  "total": 9,
+  "checks": {
+    "desktop_no_horizontal_overflow": true,
+    "real_report": true,
+    "baseline_visible_failure": true,
+    "recoverable_error_preserves_version": true,
+    "compound_pass_visible": true,
+    "empty_open_appointments": true,
+    "mobile_no_horizontal_overflow": true,
+    "keyboard_focus_moves": true,
+    "mobile_cancel_pass": true
+  },
+  "browser": "Chromium",
+  "viewports": [
+    [
+      1440,
+      1000
+    ],
+    [
+      390,
+      844
+    ]
+  ]
+}
